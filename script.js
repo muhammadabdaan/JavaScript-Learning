@@ -6,4 +6,10 @@ button.addEventListener("click" , function () {
     console.log("you click the button");
     title.textContent = "Button was clicked";
     button.textContent = "you click me";
+    changeColor(); 
 });
+
+function changeColor() {
+    title.style.color = "red";
+    button.style.backgroundColor = "blue";
+}
